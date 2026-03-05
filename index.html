@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lionel Delmo — Personal Website</title>
+    <meta
+      name="description"
+      content="Personal website of Lionel Delmo — Software Engineer, mobile developer, and tech enthusiast."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+      <div class="nav-container">
+        <a class="nav-logo" href="#hero">LD</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-name">Lionel Delmo</h1>
+        <p class="hero-tagline">Software Engineer &amp; Mobile Developer</p>
+        <p class="hero-sub">
+          Building delightful experiences at the intersection of engineering
+          and creativity.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+        <div class="hero-social">
+          <a
+            href="https://www.linkedin.com/in/delmo/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <path d="M20.447 20.452H16.89v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a1.98 1.98 0 01-1.98-1.98 1.98 1.98 0 011.98-1.98 1.98 1.98 0 011.98 1.98 1.98 1.98 0 01-1.98 1.98zm1.757 13.019H3.58V9h3.514v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+          </a>
+          <a
+            href="https://github.com/lioneldelmo"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a software engineer with a passion for building clean,
+              performant applications that people love to use. My work spans
+              mobile development, full-stack engineering, and systems with
+              real-world impact.
+            </p>
+            <p>
+              Whether it's crafting audio-reactive light effects for concert
+              crowds, building intelligent chat assistants, or working on
+              mission-critical systems, I bring the same care for detail and
+              user experience to every project.
+            </p>
+            <p>
+              When I'm not coding, you'll find me at live music events,
+              exploring new tech, or thinking about how software can make
+              everyday experiences more memorable.
+            </p>
+            <a
+              href="https://www.linkedin.com/in/delmo/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >View Full Profile on LinkedIn →</a>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number">iOS &amp; Android</span>
+              <span class="stat-label">Cross-Platform Mobile</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">React Native</span>
+              <span class="stat-label">Primary Mobile Stack</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">AI / ML</span>
+              <span class="stat-label">Applied Intelligence</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">Open Source</span>
+              <span class="stat-label">Community Contributor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <p class="section-subtitle">
+          For the full history of my professional experience, visit my
+          <a
+            href="https://www.linkedin.com/in/delmo/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >LinkedIn profile</a>.
+        </p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">Present</span>
+              <h3>Software Engineer</h3>
+              <p>
+                Developing full-stack and mobile applications, focusing on
+                performance, developer experience, and elegant architecture.
+                Working with modern JavaScript/TypeScript ecosystems,
+                React Native, and cloud-native backends.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">NASA</span>
+              <h3>Software Engineer — NASA</h3>
+              <p>
+                Contributed to mission-critical software systems at NASA,
+                working on engineering challenges that require precision,
+                reliability, and a rigorous approach to quality.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">Earlier Career</span>
+              <h3>Engineering &amp; Development Roles</h3>
+              <p>
+                Built a foundation in software engineering through roles
+                spanning mobile, web, and systems development. Gained
+                breadth across the stack while sharpening expertise in
+                mobile and applied AI.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Mobile</h3>
+            <ul class="skill-list">
+              <li>React Native</li>
+              <li>Expo SDK</li>
+              <li>iOS (Swift)</li>
+              <li>Android</li>
+              <li>Reanimated</li>
+              <li>Gesture Handler</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul class="skill-list">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>JavaScript (ES2023+)</li>
+              <li>HTML5 / CSS3</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Backend &amp; Cloud</h3>
+            <ul class="skill-list">
+              <li>Node.js</li>
+              <li>Python</li>
+              <li>REST APIs</li>
+              <li>Docker</li>
+              <li>Cloud Platforms</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>AI &amp; Data</h3>
+            <ul class="skill-list">
+              <li>LLM Integration</li>
+              <li>Chatbot Architectures</li>
+              <li>Audio Signal Processing</li>
+              <li>Machine Learning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-icon">🎵</div>
+            <h3>Concert Light Sync</h3>
+            <p>
+              A real-time audio-reactive concert light controller for iOS
+              and Android. Six stunning visual modes — strobe, pulse, wave,
+              candle, meter, and rainbow — driven by live microphone input
+              at 20&nbsp;Hz. Built with React Native, Expo SDK&nbsp;54, and
+              Reanimated for silky 60&nbsp;fps animations.
+            </p>
+            <div class="project-tags">
+              <span>React Native</span>
+              <span>Expo</span>
+              <span>Reanimated</span>
+              <span>Audio DSP</span>
+            </div>
+            <a
+              href="https://github.com/lioneldelmo/static/tree/main/concert-light-sync"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >View Project →</a>
+          </div>
+
+          <div class="project-card">
+            <div class="project-icon">🤖</div>
+            <h3>Chat Bot</h3>
+            <p>
+              An intelligent conversational assistant built on a modern
+              chatbot architecture. Designed to handle natural-language
+              queries with a clean, responsive interface. Containerised
+              with Docker for easy deployment.
+            </p>
+            <div class="project-tags">
+              <span>AI / LLM</span>
+              <span>Docker</span>
+              <span>Conversational UI</span>
+            </div>
+            <a
+              href="https://github.com/lioneldelmo/static/tree/main/chat-bot"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >View Project →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-container">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="contact-intro">
+          I'm always open to new opportunities, collaborations, or just a
+          good conversation about tech. Feel free to reach out.
+        </p>
+        <div class="contact-links">
+          <a
+            href="https://www.linkedin.com/in/delmo/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M20.447 20.452H16.89v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a1.98 1.98 0 01-1.98-1.98 1.98 1.98 0 011.98-1.98 1.98 1.98 0 011.98 1.98 1.98 1.98 0 01-1.98 1.98zm1.757 13.019H3.58V9h3.514v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            <div>
+              <strong>LinkedIn</strong>
+              <span>linkedin.com/in/delmo</span>
+            </div>
+          </a>
+          <a
+            href="https://github.com/lioneldelmo"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+            </svg>
+            <div>
+              <strong>GitHub</strong>
+              <span>github.com/lioneldelmo</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> Lionel Delmo. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Current year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Sticky nav shadow
+      const nav = document.getElementById('nav');
+      window.addEventListener('scroll', () => {
+        nav.classList.toggle('scrolled', window.scrollY > 10);
+      });
+
+      // Mobile menu toggle
+      const toggle = document.getElementById('navToggle');
+      const navLinks = document.querySelector('.nav-links');
+      toggle.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+        toggle.classList.toggle('active');
+      });
+
+      // Close menu on link click
+      document.querySelectorAll('.nav-links a').forEach((link) => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+          toggle.classList.remove('active');
+        });
+      });
+
+      // Intersection observer for fade-in animations
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+
+      document
+        .querySelectorAll('.timeline-item, .project-card, .skill-group, .stat-card, .contact-card')
+        .forEach((el) => {
+          el.classList.add('fade-in');
+          observer.observe(el);
+        });
+    </script>
+  </body>
+</html>
